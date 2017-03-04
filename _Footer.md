@@ -1,1 +1,1 @@
-Introduzione allo Sviluppo di Progetti Videoludici - 2016
+Introduzione allo Sviluppo di Progetti Videoludici - 2016 - [marcosecchi.it](http://marcosecchi.it)
