@@ -3,6 +3,6 @@
 
 *Docente: [Marco Secchi](http://marcosecchi.it)*
 
-## Contenuto
+## Contenuti del Corso
 
 1. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
