@@ -1,7 +1,7 @@
 ## Programmazione
 
 * [Lua](https://www.lua.org/): il linguaggio di programmazione utilizzato durante il corso
-* [Repl.it](https://repl.it/languages/lua): editor online
+* [Repl.it](https://repl.it/languages/lua): editor online per provare Lua
 
 ## Produttività
 
