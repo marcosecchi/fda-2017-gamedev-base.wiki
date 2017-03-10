@@ -14,8 +14,53 @@ Per provare Lua, le principali possibilità sono:
 
 # Sintassi
 
-# Variabili
+## Stampare un messaggio alla console
 
-# 
+    print("Messaggio di testo")
+
+## Commentare il codice
+
+    -- commento in una singola riga
+
+    --[[ Commento
+         su più
+         righe ]]--
+
+## Identificatori
+Un *identificatore* in Lua è un nome utilizzato per definire una variabile, una funzione, oppure un qualsiasi altro elemento definito dall'utente. Un identificatore comincia con una lettera dalla *A* alla *Z*, dalla *a* alla *z* oppure un *underscore* '_', seguito da zero o più lettere, underscore e numeri (da *0* a *9*).
+
+Lua è *case sensitive* (il che vuole dire che *pippo* è diverso da *Pippo*).
+
+Alcuni esempi di identificatori:
+
+    abc    a_123    posX    a123ca    _temp
+
+## Parole riservate
+Le parole elencate di seguito non possono essere utilizzate come identificatori, perché riservate:
+
+    and
+    break
+    do
+    else
+    elseif
+    end
+    false
+    for
+    function
+    if
+    in
+    local
+    nil
+    not
+    or
+    repeat
+    return
+    then
+    true
+    until
+    while
+
+# Variabili
+ 
 
 
