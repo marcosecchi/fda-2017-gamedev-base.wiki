@@ -6,3 +6,16 @@
 
 Lua è stato creato nel 1993 da [Roberto Ierusalimschy, Luiz Henrique de Figueiredo e Waldemar Celes](https://www.lua.org/authors.html), membri del Tecgraf/PUC-RIO, il gruppo di Tecnologia em Computação Gráfica presso la [Pontificia Università Cattolica di Rio de Janeiro, in Brasile](http://www.puc-rio.br/index.html).
 
+# Provare Lua
+
+Per provare Lua, le principali possibilità sono:
+* Installarlo sulla propria macchina
+* Usare un editor online (ad esempio [repl.it](https://repl.it/languages/lua))
+
+# Sintassi
+
+# Variabili
+
+# 
+
+
