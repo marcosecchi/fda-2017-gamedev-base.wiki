@@ -98,3 +98,25 @@ Alcuni esempi:
     "Marco" = "Antonio"         -- Errore!
 
 # Tipi di Dati
+
+| Tipo     	| Descrizione 	|
+|----------	|-------------	|
+| **nil**      	|Possiede un solo valore, *nil* la cui funzione è quella di essere differente da qualsiasi altro valore|
+| **boolean**  	|Possiede due solo valori *true* o *false*|
+| **number**   	|Può rappresentare valori interi o reali (floating points)|
+| **string**   	|Rappresenta una sequenza di caratteri|
+| **function** 	|Rappresenta un metodo scritto in *Lua* o *C*|
+| **table**    	|Può contenere qualsiasi valore ed implementa array associativi (array che possono essere indicizzati da qualunque valore, eccetto *nil* e *NaN*)|
+| **thread**   	|Viene utilizzato per l'esecuzione di coroutine|
+| **userdata** 	|Permette di immagazzinare dati *C*|
+
+## La Funzione *type*
+
+In Lua, esiste una funzione chiamata *type* che permette di conoscere il tipo della variabile. Ad esempio:
+
+    print(type(10))
+
+produrrà
+
+    number
+
