@@ -61,6 +61,9 @@ Le parole elencate di seguito non possono essere utilizzate come identificatori,
     while
 
 # Variabili
- 
 
+Una variabile è un insieme di dati in memoria che il programma può modificare. In Lua, esistono tre tipi di variabile, basati sullo *scope* (ambito):
 
+* Variabili Globali: a meno che non sia definita *local* una variabile è sempre globale
+* Variabili Locali: l'accesso di una variabile definita *local* è limitato allo *scope* in cui si trova
+* Table fields: rappresentano uno speciale tipo di variabile che può contenere qualunque cosa, eccetto il valore *nil*
