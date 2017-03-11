@@ -97,3 +97,4 @@ Alcuni esempi:
     10 = 3                      -- Errore!
     "Marco" = "Antonio"         -- Errore!
 
+# Tipi di Dati
