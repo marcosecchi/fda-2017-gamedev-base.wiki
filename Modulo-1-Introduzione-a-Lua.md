@@ -88,3 +88,12 @@ Alcuni esempi:
 
     local c, d = 2, "A value"   -- Assegnazione di due variabili locali
     local e, f = 10             -- La variabile 'f' ha valore nil
+    g = f                       -- Alla variabile 'g' è assegnato il valore della variabile 'f'
+
+> *Nota*: Non è possibile assegnare un valore ad un altro valore.
+
+Alcuni esempi:
+
+    10 = 3                      -- Errore!
+    "Marco" = "Antonio"         -- Errore!
+
