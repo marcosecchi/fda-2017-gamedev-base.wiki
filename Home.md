@@ -7,6 +7,8 @@
 
 ### Modulo 1 - Basi di Programmazione
 1. [Introduzione a Lua](Introduzione-a-Lua)
+1. [Sintassi](La sintassi di Lua)
+1. [Variabili](Le variabili in Lua)
 
 ### Modulo 2 - Gli Strumenti
 
