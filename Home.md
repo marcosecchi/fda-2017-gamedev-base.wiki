@@ -5,10 +5,18 @@
 
 ## Contenuti del Corso
 
-### Argomenti
-1. [Modulo 1 - Introduzione a Lua](Modulo-1-Introduzione-a-Lua)
+### Modulo 1 - Basi di Programmazione
+1. [Introduzione a Lua](Modulo-1-Introduzione-a-Lua)
+
+### Modulo 2 - Gli Strumenti
+
+*Coming Soon*
+
+### Modulo 3 - Progettare e Realizzare un Videogioco
+
+*Coming Soon*
 
 ### Varie
 
-1. [Setup](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Setup)
-1. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
+4. [Setup](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Setup)
+4. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
