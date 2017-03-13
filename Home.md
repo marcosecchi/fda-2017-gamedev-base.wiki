@@ -9,6 +9,7 @@
 1. [Introduzione a Lua](Introduzione-a-Lua)
 1. [Sintassi](La sintassi di Lua)
 1. [Variabili](Le variabili in Lua)
+1. [Operatori](Gli operatori in Lua)
 
 ### Modulo 2 - Gli Strumenti
 
