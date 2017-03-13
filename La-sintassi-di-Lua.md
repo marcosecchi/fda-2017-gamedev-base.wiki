@@ -58,6 +58,10 @@ Un *whitespace* permette all'interprete Lua di riconoscere un elemento nel codic
 
     local name
 
+è differente da:
+
+    localname
+
 In alcuni casi, non è necessario inserire un *whitespace* (se non per un motivo di leggibilità):
 
     sum = num1 + num2
