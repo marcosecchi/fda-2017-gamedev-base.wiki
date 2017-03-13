@@ -1,4 +1,4 @@
-# Introduzione allo Sviluppo do Progetti Videoludici
+# Introduzione allo Sviluppo di Progetti Videoludici
 **[Fastweb Digital Academy](https://www.fastwebdigital.academy/) + [DigitalBros Game Academy](http://www.dbgameacademy.it/)**
 
 *Docente: [Marco Secchi](http://marcosecchi.it)*
