@@ -1,12 +1,14 @@
 # Variabili
+Una variabile è un insieme di dati in memoria che il programma può modificare.
 
-## Tipi di Variabile
+Lua è un linguaggio tipizzato dinamicamente (*dynamically typed language*): questo significa che le variabili non hanno un *tipo* (i valori sì).
 
-Una variabile è un insieme di dati in memoria che il programma può modificare. In Lua, esistono tre tipi di variabile, basati sullo *scope* (ambito):
+## Ambiente Locale e Globale
 
-* **Variabili Globali**: a meno che non sia definita *local* una variabile è sempre globale
-* **Variabili Locali**: l'accesso di una variabile definita *local* è limitato allo *scope* in cui si trova
-* **Table fields**: rappresentano uno speciale tipo di variabile che può contenere qualunque cosa, eccetto il valore *nil*
+In Lua, a seconda del loro ambito (*scope*), le variabili possono essere:
+
+* **Globali**: a meno che non sia definita *local* una variabile è sempre globale
+* **Locali**: l'accesso di una variabile definita *local* è limitato allo *scope* in cui si trova
 
 ## Definire le Variabili
 
