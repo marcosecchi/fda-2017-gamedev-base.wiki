@@ -1,6 +1,6 @@
 # Sintassi
 
-Lua è un linguaggio di tipo libero (*free-form*): ignora gli spazi, gli a capo ed i commenti tra i vari elementi lessicali,*escluso il caso in cui vengono utilizzati come delimitatori.
+Lua è un linguaggio di tipo libero (*free-form*): ignora gli spazi, gli a capo ed i commenti tra i vari elementi lessicali, escluso il caso in cui vengono utilizzati come delimitatori.
 
 Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBero*.
 
