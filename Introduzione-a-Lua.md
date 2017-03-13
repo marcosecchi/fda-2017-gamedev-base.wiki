@@ -11,3 +11,4 @@ Lua è stato creato nel 1993 da [Roberto Ierusalimschy, Luiz Henrique de Figueir
 Per provare Lua, le principali possibilità sono:
 * Installarlo sulla propria macchina
 * Usare un editor online (ad esempio [repl.it](https://repl.it/languages/lua))
+* Utilizzare un *game engine* (vedremo come...)
