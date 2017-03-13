@@ -50,3 +50,20 @@ Le parole elencate di seguito non possono essere utilizzate come identificatori,
     until
     while
 
+## Whitespace
+
+*Whitespace* è un termine che, in Lua (ma anche in altri linguaggi), indica spazi, tabulature, a capo e commenti.
+
+Un *whitespace* permette all'interprete Lua di riconoscere un elemento nel codice da un altro. Ad esempio:
+
+    local name
+
+In alcuni casi, non è necessario inserire un *whitespace* (se non per un motivo di leggibilità):
+
+    sum = num1 + num2
+
+è identico a:
+
+    sum=num1+num2
+
+> Una linea che contiene solamente *whitespace* viene totalmente ignorata dall'interprete Lua.
