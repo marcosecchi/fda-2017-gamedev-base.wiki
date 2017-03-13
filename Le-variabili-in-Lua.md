@@ -52,7 +52,7 @@ Alcuni esempi:
 
 ## La Funzione *type*
 
-In Lua, esiste una funzione chiamata *type* che permette di conoscere il tipo della variabile. Ad esempio:
+In Lua, esiste una funzione chiamata *type* che permette di conoscere il tipo di un valore. Ad esempio:
 
     print(type(10))
 
