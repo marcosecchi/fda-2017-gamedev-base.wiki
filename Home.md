@@ -11,7 +11,7 @@
 1. [Sintassi](La sintassi di Lua)
 1. [Variabili](Le variabili in Lua)
 1. [Operatori](Gli operatori in Lua)
-1. [Loop](I Loop in Lua)
+1. [Loop](I loop in Lua)
  
 
 ### Modulo 2 - Game Programming
