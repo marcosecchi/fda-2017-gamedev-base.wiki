@@ -26,6 +26,18 @@
 
 # Link Vari
 
+## Alcuni game engine che utilizzano Lua
+
+* [Corona](https://coronalabs.com/)
+* [CryEngine](https://www.cryengine.com/)
+* [Amazon Lumberyard](https://aws.amazon.com/it/lumberyard/)
+* [Gideros Mobile](http://giderosmobile.com/)
+* [Pico-8](http://www.lexaloffle.com/pico-8.php)
+* [ShiVa3D]http://www.shiva-engine.com/
+* [Cocos2d-X](http://www.cocos2d-x.org/)
+* [Defold](http://www.defold.com/)
+* [Leadwerks](http://www.leadwerks.com/)
+
 ## Videogame in Italia
 
 * [AESVI - Associazione Editori Sviluppatori Videogiochi Italiani](http://aesvi.it/)
