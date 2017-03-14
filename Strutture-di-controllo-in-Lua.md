@@ -32,7 +32,20 @@ Sintassi:
 
 ## Controllo *if*
 
-TBD
+La struttura *if* permette di eseguire una parte di codice o di non eseguirla a seconda delle condizioni imposte.
+
+Sintassi:
+
+    if (condizione1) then
+        -- codice da eseguire
+    elseif (condizione2) then
+        -- codice da eseguire
+    ...
+    elseif (condizionen) then
+        -- codice da eseguire
+    else
+        -- codice da eseguire
+    end
 
 ## Ciclo For
 
@@ -46,13 +59,15 @@ Sintassi:
 
 ## Note
 
-### Innestare un loop all'interno di un altro
+### Innestare le strutture
 
-I loop possono essere innestati uno all'interno dell'altro.
+Le strutture qui presentate possono essere innestate una all'interno dell'altra.
 
 ### Interrompere un loop
 
-Un loop può essere interrotto tramite il comando *break*.
+Un loop può essere interrotto tramite il comando:
+
+    break
 
 ### Loop infinito
 
