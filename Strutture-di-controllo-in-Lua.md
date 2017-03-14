@@ -47,7 +47,7 @@ Sintassi:
         -- codice da eseguire
     end
 
-## Ciclo For
+## Ciclo *for*
 
 Un ciclo *for* viene ripetuto un numero predefinito di volte. Esistono due tipi di ciclo *for*:
 
