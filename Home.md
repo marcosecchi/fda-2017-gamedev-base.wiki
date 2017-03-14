@@ -20,13 +20,13 @@
 
 ### Modulo 2 - Game Programming
 
-2. *Coming Soon*
+1. *Coming Soon*
 
 ### Modulo 3 - Progettare e Realizzare un Videogioco
 
-3. *Coming Soon*
+1. *Coming Soon*
 
 ### Varie
 
-4. [Setup](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Setup)
-4. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
+1. [Setup](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Setup)
+1. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
