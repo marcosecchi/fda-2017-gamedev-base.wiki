@@ -44,14 +44,22 @@ Sintassi:
         *blocco di codice da eseguire*
     end
 
-## AltroTBD
+## Note
 
 ### Innestare un loop all'interno di un altro
-> I loop possono essere innestati uno all'interno dell'altro
+
+I loop possono essere innestati uno all'interno dell'altro.
 
 ### Interrompere un loop
 
-> Un loop può essere interrotto tramite il comando *break*
+Un loop può essere interrotto tramite il comando *break*.
 
 ### Loop infinito
 
+E' possibile creare un ciclo (volutamente o per errore) che prosegue in modo indefinito.
+
+Ad esempio:
+
+    while(true) do
+      -- codice da eseguire
+    end
