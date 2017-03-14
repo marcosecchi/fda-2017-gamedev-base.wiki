@@ -19,11 +19,26 @@ Lua supporta i seguenti operatori aritmetici:
 
 ## Operatori relazionali
 
-*Coming soon*
+Lua permette di controllare la relazione tra due operatori nei seguenti modi:
 
-## Operatori Logici
+| Operatore | Descrizione                                               |
+|-----------|-----------------------------------------------------------|
+| ==        | Controlla l'uguaglianza tra due operatori                 |
+| ~=        | Controlla la disuguaglianza tra due operatori             |
+| >         | Controlla se un operatore è maggiore di un altro          |
+| <         | Controlla se un operatore è minore di un altro            |
+| >=        | Controlla se un operatore è maggiore o uguale di un altro |
+| <=        | Controlla se un operatore è minore o uguale di un altro   |
 
-*Coming soon*
+## Operatori logici
+
+Lua permette di effettuare le seguenti operazioni logiche tra operandi:
+
+| Operatore | Descrizione                                          |
+|-----------|------------------------------------------------------|
+| and       | Ritorna 'true' se entrambi gli operandi sono 'true'  |
+| or        | Ritorna 'true' se almeno uno degli operandi è 'true' |
+| not       | Ritorna 'true' se l'operando è 'false' e viceversa   |
 
 ## Operatori vari
 
@@ -32,7 +47,24 @@ Lua supporta i seguenti operatori aritmetici:
 | ..         	| Concatenazione di stringhe|
 | #         	| Lunghezza di una stringa o di una tabella|
 
-
 # Precedenza
 
-*Coming soon*
+Gli operatori vengono eseguiti secondo il seguente schema:
+
+> ^
+> unary operators (not   #     -     ~)
+> *     /     //    %
+> +     -
+> ..
+> <<    >>
+> &
+> ~
+> |
+> <     >     <=    >=    ~=    ==
+> and
+> or
+
+E' possibile intervenire su questo ordine tramite l'utilizzo delle parentesi. Ad esempio:
+
+    10 + 2 * 3 = 16
+    (10 + 2) * 3 = 36
