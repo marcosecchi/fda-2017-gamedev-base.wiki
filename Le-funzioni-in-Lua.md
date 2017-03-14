@@ -30,4 +30,11 @@ Una funzione può avere zero o più parametri, che si comporteranno come variabi
 
 Non è necessario assegnare tutti i parametri dichiarati: quelli non assegnati avranno valore *nil*.
 
+### Numero di parametri variabile
+
+Esistono casi in cui non si conosce a priori il numero di parametri passati: in questi casi si utilizzano tre punti '...':
+
+   function nome_funzione(...)
+     -- codice della funzione
+   end
 
