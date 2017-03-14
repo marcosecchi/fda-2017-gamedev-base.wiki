@@ -51,18 +51,18 @@ Lua permette di effettuare le seguenti operazioni logiche tra operandi:
 
 Gli operatori vengono eseguiti secondo il seguente schema:
 
-> ^
-> unary operators (not   #     -     ~)
-> *     /     //    %
-> +     -
-> ..
-> <<    >>
-> &
-> ~
-> |
-> <     >     <=    >=    ~=    ==
-> and
-> or
+    ^
+    unary operators (not   #     -     ~)
+    *     /     //    %
+    +     -
+    ..
+    <<    >>
+    &
+    ~
+    |
+    <     >     <=    >=    ~=    ==
+    and
+    or
 
 E' possibile intervenire su questo ordine tramite l'utilizzo delle parentesi. Ad esempio:
 
