@@ -9,8 +9,8 @@
 
 ### Desktop
 
-* [Atom](https://atom.io/)
-* [GitHub Desktop](https://desktop.github.com/)
+* [Atom](https://atom.io/): hackable text editor, free ed open-source
+* [GitHub Desktop](https://desktop.github.com/): strumento per l'utilizzo di Git
 
 ## Linguaggi
 
@@ -18,7 +18,7 @@
 
 ## Game Engines
 
-* [LÖVE](https://love2d.org/)
+* [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
 # Link Vari
 
@@ -32,4 +32,3 @@
 * [Kongregate](http://www.kongregate.com/)
 * [Game Jolt](http://gamejolt.com/)
 * [Indie DB](http://www.indiedb.com/)
-* 
