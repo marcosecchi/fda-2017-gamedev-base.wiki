@@ -12,6 +12,10 @@
 1. [Variabili](Le-variabili-in-Lua)
 1. [Operatori](Gli-operatori-in-Lua)
 1. [Strutture di controllo](Le-strutture-di-controllo-in-Lua)
+1. [Funzioni](Le-funzioni-in-Lua)
+1. Approfondimenti sulle stringhe
+1. Approfondimenti sugli array
+1. Approfondimenti sulle tabelle
  
 
 ### Modulo 2 - Game Programming
