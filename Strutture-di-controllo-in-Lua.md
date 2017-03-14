@@ -36,12 +36,12 @@ La struttura *if* permette di eseguire una parte di codice o di non eseguirla a 
 
 Sintassi:
 
-    if (condizione1) then
+    if (condizione_1) then
         -- codice da eseguire
-    elseif (condizione2) then
+    elseif (condizione_2) then
         -- codice da eseguire
     ...
-    elseif (condizionen) then
+    elseif (condizione_n) then
         -- codice da eseguire
     else
         -- codice da eseguire
