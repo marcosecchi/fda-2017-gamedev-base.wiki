@@ -1,3 +1,5 @@
+# Link Dedicati al Corso
+
 ## Strumenti
 
 ### Online
@@ -7,7 +9,8 @@
 
 ### Desktop
 
-* *Coming Soon*
+* [Atom](https://atom.io/)
+* [GitHub Desktop](https://desktop.github.com/)
 
 ## Linguaggi
 
@@ -15,4 +18,18 @@
 
 ## Game Engines
 
-* *Coming Soon*
+* [LÖVE](https://love2d.org/)
+
+# Link Vari
+
+## Videogame in Italia
+
+* [AESVI - Associazione Editori Sviluppatori Videogiochi Italiani](http://aesvi.it/)
+
+## Dove Pubblicare?
+
+* [Itch.io](https://itch.io/)
+* [Kongregate](http://www.kongregate.com/)
+* [Game Jolt](http://gamejolt.com/)
+* [Indie DB](http://www.indiedb.com/)
+* 
