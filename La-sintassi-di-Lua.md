@@ -8,7 +8,7 @@ Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBe
 
     print("Messaggio di testo")
 
-[Visualizza Esempio](https://repl.it/GUFt/1)
+[Esempio su Repl.it](https://repl.it/GUFt/1)
 
 ## Commentare il codice
 
