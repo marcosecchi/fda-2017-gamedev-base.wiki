@@ -6,7 +6,7 @@ Sintassi:
 
     nome_funzione = function(parametro_1, ..., parametro_n)
       -- corpo della funzione
-      return valore_1, ... valore_n  -- opzionale
+      return valore_1, ..., valore_n  -- opzionale
     end
 
 Che è equivalente a scrivere:
