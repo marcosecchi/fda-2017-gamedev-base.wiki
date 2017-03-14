@@ -15,7 +15,7 @@ Un ciclo *while* prosegue fino a che una determinata condizione ha valore *true*
 Sintassi:
 
     while(condizione) do
-        blocco di codice da eseguire
+        -- codice da eseguire
     end
 
 Quando la *condizione* diventa falsa, il programma passa direttamente al codice successivo ad *end*
@@ -27,7 +27,7 @@ Un ciclo *repeat/until* è simile al precedente (*while*), ma il controllo viene
 Sintassi:
 
     repeat
-        blocco di codice da eseguire
+        -- codice da eseguire
     until condizione
 
 ## Controllo *if*
