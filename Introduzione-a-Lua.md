@@ -12,3 +12,5 @@ Per provare Lua, le principali possibilità sono:
 * Installarlo sulla propria macchina
 * Usare un editor online (ad esempio [repl.it](https://repl.it/languages/lua))
 * Utilizzare un *game engine* (vedremo come...)
+
+> Il corso si baserà sulla versione 5.1 di Lua.
