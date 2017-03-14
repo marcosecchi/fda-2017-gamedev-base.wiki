@@ -8,3 +8,9 @@ Una stringa rappresenta una sequenza di caratteri. Una stringa può essere defin
 
 Esempi:
 
+    var1 = "Testo 1"
+    var2 = 'Testo 2'
+    var3 = [[Testo 3]]
+
+## 'Escaping' dei caratteri speciali
+
