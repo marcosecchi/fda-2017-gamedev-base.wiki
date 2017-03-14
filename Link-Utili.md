@@ -7,6 +7,10 @@
 * [GitHub](https://www.github.com/): servizio di hosting (repository) per progetti
 * [Repl.it](https://repl.it/languages/lua): editor online per provare Lua
 
+### Classroom
+* [Slack](https://fda-2017-gamedev-base.slack.com): pagina Slack dedicata al corso
+* [Repl.it Classroom](https://repl.it/classroom/invite/D6hPy4C): classe virtuale del corso
+
 ### Desktop
 
 * [Atom](https://atom.io/): hackable text editor, free ed open-source
