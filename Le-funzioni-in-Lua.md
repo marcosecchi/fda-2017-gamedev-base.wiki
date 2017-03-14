@@ -34,7 +34,7 @@ Non è necessario assegnare tutti i parametri dichiarati: quelli non assegnati a
 
 Esistono casi in cui non si conosce a priori il numero di parametri passati: in questi casi si utilizzano tre punti '...':
 
-   function nome_funzione(...)
-     -- codice della funzione
-   end
+    function nome_funzione(...)
+      -- codice della funzione
+    end
 
