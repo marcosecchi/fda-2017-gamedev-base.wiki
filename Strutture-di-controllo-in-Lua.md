@@ -72,7 +72,7 @@ La variabile può essere utilizzata all'interno del blocco (è quindi un valore 
 
 ### Ciclo *for* generico
 
-Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempio *ipairs*:
+Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempio *ipairs()*:
 
     for chiave, valore in ipairs(array) do
         -- codice da eseguire
