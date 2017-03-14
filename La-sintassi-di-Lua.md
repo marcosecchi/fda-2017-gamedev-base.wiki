@@ -8,8 +8,6 @@ Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBe
 
     print("Messaggio di testo")
 
-[Esempio su Repl.it](https://repl.it/GUFt/1)
-
 ## Commentare il codice
 
     -- commento in una singola riga
@@ -17,6 +15,8 @@ Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBe
     --[[ Commento
          su più
          righe ]]--
+
+[Esempio su Repl.it](https://repl.it/GUFt/1)
 
 ## Identificatori
 Un *identificatore* (o nome) in Lua è un nome utilizzato per definire una variabile, una funzione, oppure un qualsiasi altro elemento definito dall'utente. Un identificatore comincia con una lettera dalla *A* alla *Z*, dalla *a* alla *z* oppure un *underscore* '_', seguito da zero o più lettere, underscore e numeri (da *0* a *9*).
