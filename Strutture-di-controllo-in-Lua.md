@@ -49,12 +49,33 @@ Sintassi:
 
 ## Ciclo For
 
-Un ciclo *for* viene ripetuto un numero predefinito di volte
+Un ciclo *for* viene ripetuto un numero predefinito di volte. Esistono due tipi di ciclo *for*:
+
+* numerico
+* generico
+
+### Ciclo *for* numerico
+
+Il ciclo numerico ripete un blocco di codice seconda una progressione numerica.
 
 Sintassi:
 
-    for *variabile*,*valore_finale* *valore*, *incremento* do
-        *blocco di codice da eseguire*
+    for variabile = valore_iniziale, valore_finale, passo do
+        -- codice da eseguire
+    end
+
+Gli elementi *valore_iniziale*, *valore_finale* e *passo* vengono calcolati all'inizio del ciclo e non variano.
+
+Se il valore *passo* non viene inserito, viene utilizzato un valore pari a *1*.
+
+La variabile può essere utilizzata all'interno del blocco (è quindi un valore locale).
+
+### Ciclo *for* generico
+
+Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempio *ipairs*:
+
+    for chiave, valore in ipairs(array) do
+        -- codice da eseguire
     end
 
 ## Note
