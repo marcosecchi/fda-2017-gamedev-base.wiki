@@ -10,8 +10,6 @@ In Lua, a seconda del loro ambito (*scope*), le variabili possono essere:
 * **Globali**: a meno che non sia definita *local* una variabile è sempre globale
 * **Locali**: l'accesso di una variabile definita *local* è limitato allo *scope* in cui si trova
 
-[Esempio 2](https://repl.it/GWai/2)
-
 ## Definire le Variabili
 
 Una definizione di variabile può avere un tipo (opzionale) seguito da una lista di una o più variabili.
@@ -38,6 +36,8 @@ Alcuni esempi:
 
     10 = 3                      -- Errore!
     "Marco" = "Antonio"         -- Errore!
+
+[Esempio 2](https://repl.it/GWai/2)
 
 # Tipi di Dati
 
