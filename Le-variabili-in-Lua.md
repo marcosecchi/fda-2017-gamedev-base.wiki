@@ -37,7 +37,7 @@ Alcuni esempi:
     10 = 3                      -- Errore!
     "Marco" = "Antonio"         -- Errore!
 
-[Esempio 2](https://repl.it/GWai/2)
+[Esempio](https://repl.it/GWai/2)
 
 # Tipi di Dati
 
