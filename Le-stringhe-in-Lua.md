@@ -35,7 +35,7 @@ Alcune funzioni permettono di manipolare il testo in una stringa. Di seguito son
 * **string.format(stringa, ...)**: formatta il testo di una stringa
 
 ## Concatenare le stringhe
-Come visto in precedenza, è possibile concatenare due stringhe utilizzando i due punti *..*
+Come abbiamo [visto in precedenza](https://github.com/marcosecchi/fda-2017-gamedev-base/wiki/Gli-operatori-in-Lua#operatori-vari), è possibile concatenare due stringhe utilizzando i due punti *..*
 
     print(stringa1 .. stringa2)
 
