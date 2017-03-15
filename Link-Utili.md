@@ -6,6 +6,7 @@
 
 * [GitHub](https://www.github.com/): servizio di hosting (repository) per progetti
 * [Repl.it](https://repl.it/languages/lua): editor online per provare Lua
+* [Blockly](https://developers.google.com/blockly/): non utilizzato durante il corso, ma utile per ragionare in modo visuale sul codice
 
 ### Classroom
 * [Slack](https://fda-2017-gamedev-base.slack.com): pagina Slack dedicata al corso
