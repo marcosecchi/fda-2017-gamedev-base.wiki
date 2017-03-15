@@ -1,16 +1,16 @@
 # Le strutture di controllo
 
-Una struttura di controllo permette di decidere se una parte di codice viene eseguita ed eventualmente quante volte.
+Una struttura di controllo permette di decidere se una parte di codice viene eseguita (ed eventualmente il numero di volte).
 
 Lua fornisce le seguenti strutture di controllo:
 * **while/do/end**
 * **repeat/until**
 * **if/then/(elseif/then)/(else)/end**
-* **for** (due versioni)
+* **for** (in due versioni)
 
 ## Ciclo *while*
 
-Un ciclo *while* prosegue fino a che una determinata condizione ha valore *true*: è quindi possibile che il codice non venga mai eseguito.
+Un ciclo *while* prosegue fino a che una determinata condizione ha valore *true*.
 
 Sintassi:
 
@@ -21,15 +21,22 @@ Sintassi:
 Quando la *condizione* diventa falsa, il programma passa direttamente al codice successivo ad *end*
 
 [Esempio su Repl.it](https://repl.it/GWp7/3)
+
+> E' possibile che il codice non venga mai eseguito.
+
 ## Ciclo *repeat/until*
 
-Un ciclo *repeat/until* è simile al precedente (*while*), ma il controllo viene eseguito dopo che il blocco di codice è stato eseguito: il codice viene sempre eseguito almeno una volta.
+Un ciclo *repeat/until* è simile al precedente (*while*), ma il controllo viene eseguito dopo che il blocco di codice è stato eseguito.
 
 Sintassi:
 
     repeat
         -- codice da eseguire
     until condizione
+
+> Il codice viene sempre eseguito almeno una volta.
+
+[Esempio su Repl.it](https://repl.it/GWqr/1)
 
 ## Controllo *if*
 
@@ -47,6 +54,8 @@ Sintassi:
     else
         -- codice da eseguire
     end
+
+[Esempio su Repl.it](https://repl.it/GWr3/3)
 
 ## Ciclo *for*
 
