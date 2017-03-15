@@ -14,3 +14,27 @@ Esempi:
 
 ## 'Escaping' dei caratteri speciali
 
+Il carattere di *escape* '\' permette di cambiare il comportamento normale di un carattere all'interno di una stringa.
+
+Alcuni esempi:
+
+    print("\"")  -- stampa le virgolette doppie
+    print("prima riga\nseconda riga")  -- stampa il testo su due righe
+
+## Manipolare le stringhe
+
+Alcune funzioni permettono di manipolare il testo in una stringa. Di seguito sono riportati alcuni metodi forniti da Lua:
+
+* **string.upper(stringa)**: il testo viene reso tutto maiuscolo
+* **string.lower(stringa)**: il testo viene reso tutto minuscolo
+* **string.gsub(stringa, stringa_da_cercare, stringa_da_sostiruire)**: sostituisce tutte le occorrenze di un testo, con un altro testo
+* **string.strfind(stringa, stringa_da_cercare)**: ritorna il punto di inizio e di fine della stringa cercata oppure *nil* se non trova niente
+* **string.reverse(stringa)**: ritorna una stringa che è l'inverso di quella passata
+* **string.len(stringa)**: ritorna il numero di caratteri della stringa
+* **string.rep(stringa, n)**: ripete la stringa un numero *n* di volte
+
+
+
+
+
+
