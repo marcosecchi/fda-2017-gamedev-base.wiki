@@ -52,7 +52,7 @@ Lua permette di effettuare le seguenti operazioni logiche tra operandi:
 Gli operatori vengono eseguiti secondo il seguente schema:
 
     ^
-    unary operators (not   #     -     ~)
+    operatori unari (not   #     -     ~)
     *     /     //    %
     +     -
     ..
