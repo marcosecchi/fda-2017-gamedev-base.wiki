@@ -34,8 +34,10 @@ Alcune funzioni permettono di manipolare il testo in una stringa. Di seguito son
 * **string.rep(stringa, n)**: ripete la stringa un numero *n* di volte
 * **string.format(stringa, ...)**: formatta il testo di una stringa
 
-> Come visto in precedenza, è possibile concatenare due stringhe utilizzando i due punti *..*
+## Concatenare le stringhe
+Come visto in precedenza, è possibile concatenare due stringhe utilizzando i due punti *..*
 
+    print(stringa1 .. stringa2)
 
 
 
