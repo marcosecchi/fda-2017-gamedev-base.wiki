@@ -27,7 +27,7 @@ Alcune funzioni permettono di manipolare il testo in una stringa. Di seguito son
 
 * **string.upper(stringa)**: il testo viene reso tutto maiuscolo
 * **string.lower(stringa)**: il testo viene reso tutto minuscolo
-* **string.gsub(stringa, stringa_da_cercare, stringa_da_sostiruire)**: sostituisce tutte le occorrenze di un testo, con un altro testo
+* **string.gsub(stringa, stringa_da_cercare, stringa_da_sostituire)**: sostituisce tutte le occorrenze di un testo, con un altro testo
 * **string.strfind(stringa, stringa_da_cercare)**: ritorna il punto di inizio e di fine della stringa cercata oppure *nil* se non trova niente
 * **string.reverse(stringa)**: ritorna una stringa che è l'inverso di quella passata
 * **string.len(stringa)**: ritorna il numero di caratteri della stringa
