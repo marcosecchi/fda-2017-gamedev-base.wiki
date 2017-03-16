@@ -34,6 +34,8 @@ Alcune funzioni permettono di manipolare il testo in una stringa. Di seguito son
 * **string.rep(stringa, n)**: ripete la stringa un numero *n* di volte
 * **string.format(stringa, ...)**: formatta il testo di una stringa
 
+[Esempio su Repl.it](https://repl.it/GWy4/latest/162317)
+
 ## Concatenare le stringhe
 Come abbiamo [visto in precedenza](https://github.com/marcosecchi/fda-2017-gamedev-base/wiki/Gli-operatori-in-Lua#operatori-vari), è possibile concatenare due stringhe utilizzando i due punti *..*
 
