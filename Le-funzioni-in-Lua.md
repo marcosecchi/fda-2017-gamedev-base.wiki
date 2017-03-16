@@ -1,6 +1,6 @@
 # Le funzioni
 
-Una funzione permette di raggruppare, all'interno di un programma, una serie di istruzioni che permettono di risolvere operazioni più o meno complesse ricevendo una serie di valori in ingresso (*input*) e producendone in uscita (*output*).
+Una funzione permette di raggruppare, all'interno di un programma, una serie di istruzioni che risolvono operazioni più o meno complesse ricevendo una serie di valori in ingresso (*input*) e producendone in uscita (*output*).
 
 Sintassi:
 
