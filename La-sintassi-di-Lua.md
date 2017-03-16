@@ -54,7 +54,7 @@ Le parole elencate di seguito non possono essere utilizzate come identificatori,
 
 *Whitespace* è un termine che, in Lua (ma anche in altri linguaggi), indica spazi, tabulature, a capo e commenti.
 
-Un *whitespace* permette all'interprete Lua di riconoscere un elemento nel codice da un altro. Ad esempio:
+Un *whitespace* permette all'interprete Lua di riconoscere un elemento di codice da un altro. Ad esempio:
 
     local name
 
