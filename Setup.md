@@ -11,6 +11,7 @@
 1. Accedere tramite l'account GitHub precedentemente creato (oppure scegliere una delle altre opzioni proposte)
 1. Visitare la pagina di iscrizione alla classe virtuale
 
+# Test
 ## LÖVE
 
 1. Scaricare [LÖVE](https://love2d.org/)
