@@ -1,6 +1,6 @@
 # Sintassi
 
-Lua è un linguaggio di tipo libero (*free-form*): ignora gli spazi, gli a capo ed i commenti tra i vari elementi lessicali, escluso il caso in cui vengono utilizzati come delimitatori.
+Lua è un linguaggio di tipo libero (*free-form*): ignora gli spazi, gli a capo ed i commenti tra i vari elementi lessicali, escluso il caso in cui vengano utilizzati come delimitatori.
 
 Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBero*.
 
@@ -16,12 +16,10 @@ Lua è *case-sensitive*: *albero* è diverso da *Albero* che è diverso da *alBe
          su più
          righe ]]--
 
-[Esempio su Repl.it](https://repl.it/GUFt/1)
+[Esempio su Repl.it](https://repl.it/GUFt/latest/162317)
 
 ## Identificatori
-Un *identificatore* (o nome) in Lua è un nome utilizzato per definire una variabile, una funzione, oppure un qualsiasi altro elemento definito dall'utente. Un identificatore comincia con una lettera dalla *A* alla *Z*, dalla *a* alla *z* oppure un *underscore* '_', seguito da zero o più lettere, underscore e numeri (da *0* a *9*).
-
-Lua è *case sensitive* (il che vuole dire che *pippo* è diverso da *Pippo*).
+Un *identificatore* (o nome) in Lua è un nome utilizzato per definire una variabile, una funzione, oppure un qualsiasi altro elemento. Un identificatore comincia con una lettera dalla *A* alla *Z*, dalla *a* alla *z* oppure un *underscore* '_', seguito da zero o più lettere, underscore e numeri (da *0* a *9*).
 
 Alcuni esempi di identificatori:
 
@@ -64,7 +62,7 @@ Un *whitespace* permette all'interprete Lua di riconoscere un elemento nel codic
 
     localname
 
-In alcuni casi, non è necessario inserire un *whitespace* (se non per un motivo di leggibilità):
+In alcuni casi, non è necessario inserire un *whitespace* (se non per motivi di leggibilità):
 
     sum = num1 + num2
 
