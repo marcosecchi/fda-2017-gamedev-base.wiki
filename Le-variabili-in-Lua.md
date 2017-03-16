@@ -32,9 +32,7 @@ Alcuni esempi:
     local e, f = 10             -- La variabile 'f' ha valore nil
     g = f                       -- Alla variabile 'g' è assegnato il valore della variabile 'f'
 
-> *Nota*: Non è possibile assegnare un valore ad un altro valore.
-
-Alcuni esempi:
+Non è possibile assegnare un valore ad un altro valore. Ad esempio:
 
     10 = 3                      -- Errore!
     "Marco" = "Antonio"         -- Errore!
