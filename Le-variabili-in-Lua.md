@@ -32,12 +32,12 @@ Alcuni esempi:
     local e, f = 10             -- La variabile 'f' ha valore nil
     g = f                       -- Alla variabile 'g' è assegnato il valore della variabile 'f'
 
+[Esempio su Repl.it](https://repl.it/GWai/latest/162317)
+
 Non è possibile assegnare un valore ad un altro valore. Ad esempio:
 
     10 = 3                      -- Errore!
     "Marco" = "Antonio"         -- Errore!
-
-[Esempio su Repl.it](https://repl.it/GWai/latest/162317)
 
 # Tipi di Dati
 
