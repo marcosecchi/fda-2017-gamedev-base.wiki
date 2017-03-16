@@ -40,3 +40,4 @@ Esistono casi in cui non si conosce a priori il numero di parametri passati: in 
       -- codice della funzione
     end
 
+[Esempio su Repl.it](https://repl.it/GYHn/latest/162317)
