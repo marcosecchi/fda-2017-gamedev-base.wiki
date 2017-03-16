@@ -16,7 +16,7 @@
 
 > Non provenendo da uno sviluppatore registrato, potrebbe essere necessario autorizzare l'applicazione.
 
-# Atom
+## Atom
 
 1. Scaricare [Atom](https://atom.io/)
 1. Installarlo sulla propria macchina
