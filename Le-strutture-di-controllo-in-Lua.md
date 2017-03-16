@@ -1,6 +1,6 @@
 # Le strutture di controllo
 
-Una struttura di controllo permette di decidere se una parte di codice viene eseguita (ed eventualmente il numero di volte).
+Una struttura di controllo permette di decidere se e quante volte una parte di codice viene eseguita.
 
 Lua fornisce le seguenti strutture di controllo:
 * **while/do/end**
@@ -18,11 +18,11 @@ Sintassi:
         -- codice da eseguire
     end
 
-Quando la *condizione* diventa falsa, il programma passa direttamente al codice successivo ad *end*
+Quando la *condizione* diventa falsa, il programma passa direttamente al codice che segue *end*
 
 [Esempio su Repl.it](https://repl.it/GWp7/3)
 
-> E' possibile che il codice non venga mai eseguito.
+> Nota: è possibile che il codice non venga mai eseguito.
 
 ## Ciclo *repeat/until*
 
@@ -32,15 +32,15 @@ Sintassi:
 
     repeat
         -- codice da eseguire
-    until condizione
+    until (condizione)
 
-> Il codice viene sempre eseguito almeno una volta.
+> Nota: il codice viene sempre eseguito almeno una volta.
 
-[Esempio su Repl.it](https://repl.it/GWqr/1)
+[Esempio su Repl.it](https://repl.it/GWqr/latest/162317)
 
 ## Controllo *if*
 
-La struttura *if* permette di eseguire una parte di codice o di non eseguirla a seconda delle condizioni imposte.
+La struttura *if* permette di eseguire o non eseguire una parte di codice a seconda delle condizioni imposte.
 
 Sintassi:
 
@@ -55,7 +55,7 @@ Sintassi:
         -- codice da eseguire
     end
 
-[Esempio su Repl.it](https://repl.it/GWr3/3)
+[Esempio su Repl.it](https://repl.it/GWr3/latest/162317)
 
 ## Ciclo *for*
 
@@ -66,7 +66,7 @@ Un ciclo *for* viene ripetuto un numero predefinito di volte. Esistono due tipi 
 
 ### Ciclo *for* numerico
 
-Il ciclo numerico ripete un blocco di codice seconda una progressione numerica.
+Il ciclo numerico ripete un blocco di codice secondo una progressione numerica.
 
 Sintassi:
 
@@ -80,7 +80,7 @@ Se il valore *passo* non viene inserito, viene utilizzato un valore pari a *1*.
 
 La variabile può essere utilizzata all'interno del blocco (è quindi un valore locale).
 
-[Esempio su Repl.it](https://repl.it/GWuE/2)
+[Esempio su Repl.it](https://repl.it/GWuE/latest/162317)
 
 ### Ciclo *for* generico
 
@@ -90,15 +90,17 @@ Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempi
         -- codice da eseguire
     end
 
+[Esempio su Repl.it](https://repl.it/GYG4/latest/162317)
+
 ## Note
 
 ### Innestare le strutture
 
 Le strutture qui presentate possono essere innestate una all'interno dell'altra.
 
-### Interrompere un loop
+### Interrompere un ciclo
 
-Un loop può essere interrotto tramite il comando:
+Un ciclo può essere interrotto tramite il comando:
 
     break
 
