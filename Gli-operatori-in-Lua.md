@@ -20,7 +20,7 @@ Lua supporta i seguenti operatori aritmetici:
 
 ## Operatori relazionali
 
-Lua permette di controllare la relazione tra due operatori nei seguenti modi:
+Lua permette di controllare la relazione tra due operandi nei seguenti modi:
 
 | Operatore | Descrizione                                               |
 |-----------|-----------------------------------------------------------|
