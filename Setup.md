@@ -9,7 +9,7 @@
 1. Accedere tramite l'account GitHub precedentemente creato (oppure scegliere una delle altre opzioni proposte)
 1. Visitare la pagina di iscrizione alla classe virtuale
 
-## Test
+#TAtom
 
 1. Scaricare [Atom](https://atom.io/)
 1. Installarlo sulla propria macchina
