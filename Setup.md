@@ -26,3 +26,5 @@
 
 1. Scaricare [Atom](https://atom.io/)
 1. Installarlo sulla propria macchina
+
+## Atom
