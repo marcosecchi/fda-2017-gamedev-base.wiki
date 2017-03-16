@@ -31,7 +31,7 @@ Lua permette di controllare la relazione tra due operatori nei seguenti modi:
 | >=        | Controlla se un operatore è maggiore o uguale di un altro |
 | <=        | Controlla se un operatore è minore o uguale di un altro   |
 
-[Esemipo su Repl.it](https://repl.it/GWwV/latest/162317)
+[Esempio su Repl.it](https://repl.it/GWwV/latest/162317)
 
 ## Operatori logici
 
