@@ -80,6 +80,8 @@ Se il valore *passo* non viene inserito, viene utilizzato un valore pari a *1*.
 
 La variabile può essere utilizzata all'interno del blocco (è quindi un valore locale).
 
+[Esempio su Repl.it](https://repl.it/GWuE/2)
+
 ### Ciclo *for* generico
 
 Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempio *ipairs()*:
