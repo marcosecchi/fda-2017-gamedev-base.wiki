@@ -5,6 +5,7 @@ Un operatore è un simbolo (formato da uno o più caratteri) che permette all'in
 # Tipi di operatori
 
 ## Operatori aritmetici
+
 Lua supporta i seguenti operatori aritmetici:
 
 | Operatore 	| Descrizione      	|
@@ -29,6 +30,8 @@ Lua permette di controllare la relazione tra due operatori nei seguenti modi:
 | <         | Controlla se un operatore è minore di un altro            |
 | >=        | Controlla se un operatore è maggiore o uguale di un altro |
 | <=        | Controlla se un operatore è minore o uguale di un altro   |
+
+[Esemipo su Repl.it](https://repl.it/GWwV/latest/162317)
 
 ## Operatori logici
 
