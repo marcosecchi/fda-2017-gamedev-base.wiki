@@ -43,6 +43,8 @@ Lua permette di effettuare le seguenti operazioni logiche tra operandi:
 | or        | Ritorna 'true' se almeno uno degli operandi è 'true' |
 | not       | Ritorna 'true' se l'operando è 'false' e viceversa   |
 
+> E' possibile concatenare diverse operazioni logiche, eventualmente con l'aiuto delle parentesi per modificare la priorità di esecuzione.
+
 ## Operatori vari
 
 | Operatore 	| Descrizione      	|
