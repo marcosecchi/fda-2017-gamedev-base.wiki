@@ -9,12 +9,14 @@
 1. Accedere tramite l'account GitHub precedentemente creato (oppure scegliere una delle altre opzioni proposte)
 1. Visitare la pagina di iscrizione alla classe virtuale
 
+
 # LÖVE
 
 1. Scaricare [LÖVE](https://love2d.org/)
 1. Installarlo sulla propria macchina
 
 > Non provenendo da uno sviluppatore registrato, potrebbe essere necessario autorizzare l'applicazione.
+
 
 # Atom
 
