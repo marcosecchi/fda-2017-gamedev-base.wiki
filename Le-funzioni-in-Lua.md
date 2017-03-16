@@ -28,6 +28,8 @@ Per poter eseguire il codice di una funzione, la si deve 'chiamare'.
 
 Una funzione può avere zero o più parametri, che si comporteranno come variabili locali all'interno del blocco della funzione stessa.
 
+[Esempio su Repl.it](https://repl.it/GYHW/latest/162317)
+
 Non è necessario assegnare tutti i parametri dichiarati: quelli non assegnati avranno valore *nil*.
 
 ### Numero di parametri variabile
