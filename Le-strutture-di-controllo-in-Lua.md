@@ -113,3 +113,5 @@ Ad esempio:
     while(true) do
       -- codice da eseguire
     end
+
+[Esempio su Repl.it](https://repl.it/GYGv/latest/162317)
