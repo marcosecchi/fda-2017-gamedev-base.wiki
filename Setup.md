@@ -7,7 +7,9 @@
 
 ## Repl.it
 
-## Repl.it
+1. Visitare [Repl.it](https://repl.it)
+1. Accedere tramite l'account GitHub precedentemente creato (oppure scegliere una delle altre opzioni proposte)
+1. Visitare la pagina di iscrizione alla classe virtuale
 
 ## Love2D
 
