@@ -39,3 +39,5 @@ Alcune funzioni, elencate di seguito, permettono di manipolare le tabelle:
 * **table.sort (tabella [, comparatore])**: ordina la tabella, eventualmente utilizzando il comparatore opzionale
 
 > Nota: le parentesi quadre indicano dei valori opzionali
+
+[Esempio su Repl.it](https://repl.it/GZVS/latest/162317)
