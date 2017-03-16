@@ -13,9 +13,10 @@
 1. [Operatori](Gli-operatori-in-Lua)
 1. [Strutture di controllo](Le-strutture-di-controllo-in-Lua)
 1. [Funzioni](Le-funzioni-in-Lua)
-1. [Approfondimenti sulle stringhe](Le-stringhe-in-Lua)
-1. Approfondimenti sulle tabelle
-1. Approfondimenti sugli array
+1. Approfondimenti
+    2. [Stringhe](Le-stringhe-in-Lua)
+    2. [Tabelle](Le-tabelle-in-Lua)
+    2. [Array](Gli-array-in-Lua)
  
 
 ### Modulo 2 - Game Programming
