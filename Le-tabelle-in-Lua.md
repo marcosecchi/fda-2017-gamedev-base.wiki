@@ -32,10 +32,10 @@ che equivale a scrivere:
 
 Alcune funzioni, elencate di seguito, permettono di manipolare le tabelle:
 
-* **table.concat (tabella [, separatore [, i [, j]]])**: 
-* **table.insert (tabella, [pos,] value)**:
-* **table.maxn (tabella)**:
-* **table.remove (tabella [, posizione])**:
-* **table.sort (tabella [, comparatore])**:
+* **table.concat (tabella [, separatore [, indice_inizio [,indice_fine]]])**: concatena le stringhe in una tabella secondo i parametri assegnati
+* **table.insert (tabella [, posizione,] valore)**: inserisce un valore nella tabella alla posizione indicata
+* **table.remove (tabella [, posizione])**: rimuove un elemento dalla tabella alla posizione indicata, ritornandone il valore
+* **table.maxn (tabella)**: restituisce l'indice numerico più alto della tabella
+* **table.sort (tabella [, comparatore])**: ordina la tabella, eventualmente utilizzando il comparatore opzionale
 
-
+> Nota: le parentesi quadre indicano dei valori opzionali
