@@ -1,4 +1,4 @@
-#Tabelle
+# Tabelle
 
 Le tabelle in Lua permettono di creare i più disparati tipi di strutture, come array, liste, etc. Lua utilizza degli [array associativi](https://it.wikipedia.org/wiki/Array_associativo).
 
