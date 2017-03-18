@@ -22,6 +22,7 @@
 ### Modulo 2 - Game Programming
 
 1. [Introduzione a LÖVE](Introduzione-a-Love2D)
+1. [Lifecycle di LÖVE](Lifecycle-di-Love2D)
 
 ### Modulo 3 - Progettare e Realizzare un Videogioco
 
