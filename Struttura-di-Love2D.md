@@ -1,4 +1,4 @@
-## Il Lifecycle di LÖVE
+## La struttura di un videogioco in LÖVE
 
 Quando si lancia un videogame realizzato in LÖVE, questo si preoccupa di lanciare una serie di funzioni (*callbacks*) che vengono ripetute secondo una logica ben precisa.
 
