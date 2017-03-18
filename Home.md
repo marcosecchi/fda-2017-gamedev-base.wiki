@@ -19,7 +19,14 @@
     1. [Stringhe](Le-stringhe-in-Lua)
     2. [Tabelle](Le-tabelle-in-Lua)
     3. [Array](Gli-array-in-Lua)
- 
+
+#### Git
+
+*Coming Soon*
+
+#### Markdown
+
+*Coming Soon*
 
 ### Modulo 2 - Game Programming
 
