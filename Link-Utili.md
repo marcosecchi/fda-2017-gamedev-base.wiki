@@ -17,6 +17,10 @@
 * [Atom](https://atom.io/): hackable text editor, free ed open-source
 * [GitHub Desktop](https://desktop.github.com/): strumento per l'utilizzo di Git
 
+### Git
+
+* [Git](https://git-scm.com/)
+
 ## Linguaggi
 
 * [Lua](https://www.lua.org/): il linguaggio di programmazione utilizzato durante il corso
