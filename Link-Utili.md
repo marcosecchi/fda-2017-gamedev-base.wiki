@@ -19,7 +19,7 @@
 
 ### Git
 
-* [Git](https://git-scm.com/)
+* [Git](https://git-scm.com/): pagina ufficiale di Git
 
 ## Linguaggi
 
