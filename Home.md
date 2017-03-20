@@ -23,6 +23,7 @@
 #### Git
 
 1. [Introduzione a Git](Introduzione-a-Git)
+1. [Usare Git](Usare-Git)
 
 #### Markdown
 
