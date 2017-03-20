@@ -4,4 +4,6 @@
 
 fonte: [git-scm.com](https://git-scm.com/)
 
-Durante questo corso introdurremo alcuni elementi importanti di Git, ma non li approfondiremo. 
+# Utilizzare Git durante il corso
+
+Durante questo corso introdurremo alcuni elementi importanti di Git, ma non li approfondiremo. Lo strumento utilizzato sarà [GitHub Desktop](https://github.com/marcosecchi/fda-2017-gamedev-base/wiki/Setup#github-desktop).
