@@ -24,10 +24,7 @@
 
 1. [Introduzione a Git](Introduzione-a-Git)
 1. [Usare Git](Usare-Git)
-
-#### Markdown
-
-*Coming Soon*
+1. [Documentare il proprio progetto](Documentare-un-progetto)
 
 ### Modulo 2 - Game Programming
 
