@@ -14,7 +14,7 @@ Esempi:
 
 ## 'Escaping' dei caratteri speciali
 
-Il carattere di *escape* '\' permette di cambiare il comportamento normale di un carattere all'interno di una stringa.
+Il carattere di *escape* '\\' permette di cambiare il comportamento normale di un carattere all'interno di una stringa.
 
 Alcuni esempi:
 
