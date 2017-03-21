@@ -36,3 +36,10 @@ Durante l'esecuzione, le funzioni elencate sopra, vengono eseguite secondo le se
 > Il ciclo si ripete all'infinito oppure fino a che il programma non viene interroto.
 
 > I punti 2. e 3. vengono eseguiti ad ogni frame visualizzato a schermo
+
+## Il file *conf.lua*
+
+come accennato in precedenza, il file *conf.lua* viene utilizzato per inizializzare alcuni elementi del programma, come le dimensioni dello schermo.
+Deve contenere una singola funzione di callback, chiamata *love.conf*, che viene chiamata prima che il programma vero e proprio venga eseguito.
+
+Per un elenco completo dei parametri disponibili, si rimanda alla [documentazione ufficiale](https://love2d.org/wiki/Config_Files).
