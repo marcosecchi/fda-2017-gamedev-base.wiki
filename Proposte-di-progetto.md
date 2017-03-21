@@ -1,16 +1,22 @@
-## Proposta 1
+## Proposta 1: Flappy Bird Clone
 
 *Livello di difficoltà:* :octocat: 
 
 *Coming Soon*
 
-## Proposta 2
+## Proposta 2: Roguelike
 
 *Livello di difficoltà:* :octocat: :octocat:
 
 *Coming Soon*
 
-## Proposta 3
+## Proposta 3: Space Shooter
+
+*Livello di difficoltà:* :octocat: :octocat: :octocat:
+
+*Coming Soon*
+
+## Proposta 4: WWII Shooter
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
