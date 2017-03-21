@@ -34,7 +34,7 @@
 
 *Coming Soon*
 
-## Proposta 4: WWII Shooter
+## Proposta 4: Dieselpunk Shooter
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
