@@ -2,11 +2,11 @@
 
 *Livello di difficoltà:* :octocat: 
 
-### Specifiche
+#### Specifiche
 
 *Coming Soon*
 
-### Repository Link
+#### Repository Link
 
 *Coming Soon*
 
@@ -14,17 +14,23 @@
 
 *Livello di difficoltà:* :octocat: :octocat:
 
+#### Specifiche
+
+*Coming Soon*
+
+#### Repository Link
+
 *Coming Soon*
 
 ## Proposta 3: Space Shooter
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
-### Specifiche
+#### Specifiche
 
 *Coming Soon*
 
-### Repository Link
+#### Repository Link
 
 *Coming Soon*
 
@@ -32,11 +38,11 @@
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
-### Specifiche
+#### Specifiche
 
 *Coming Soon*
 
-### Repository Link
+#### Repository Link
 
 *Coming Soon*
 
