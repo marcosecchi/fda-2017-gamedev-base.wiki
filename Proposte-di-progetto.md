@@ -2,6 +2,12 @@
 
 *Livello di difficoltà:* :octocat: 
 
+### Specifiche
+
+*Coming Soon*
+
+### Repository Link
+
 *Coming Soon*
 
 ## Proposta 2: Roguelike
@@ -14,11 +20,23 @@
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
+### Specifiche
+
+*Coming Soon*
+
+### Repository Link
+
 *Coming Soon*
 
 ## Proposta 4: WWII Shooter
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
+
+### Specifiche
+
+*Coming Soon*
+
+### Repository Link
 
 *Coming Soon*
 
