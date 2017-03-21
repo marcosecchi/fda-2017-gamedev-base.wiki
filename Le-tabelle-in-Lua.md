@@ -37,6 +37,7 @@ Alcune funzioni, elencate di seguito, permettono di manipolare le tabelle:
 * **table.remove (tabella [, posizione])**: rimuove un elemento dalla tabella alla posizione indicata, ritornandone il valore
 * **table.maxn (tabella)**: restituisce l'indice numerico più alto della tabella
 * **table.sort (tabella [, comparatore])**: ordina la tabella, eventualmente utilizzando il comparatore opzionale
+* **table.getn(tabella)**: restituisce il numero di elementi presenti nella tabella (cioè, la sua lunghezza)
 
 > Nota: le parentesi quadre indicano dei valori opzionali
 
