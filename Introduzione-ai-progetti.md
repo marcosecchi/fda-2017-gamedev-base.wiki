@@ -1,0 +1,7 @@
+Tutti i membri del corso sono invitati a partecipare ad un gruppo per la realizzazione di un videogame. Le regole da seguire sono elencate di seguito:
+
+* il progetto deve essere realizzato in Lua/LÖVE
+* il progetto deve essere salvato su GitHub
+* le proposte di progetto saranno tre ed ogni gruppo può scegliere il progetto che preferisce
+* più di un gruppo può scegliere la stessa proposta di progetto
+* i gruppi devono essere formati da tre o più persone
