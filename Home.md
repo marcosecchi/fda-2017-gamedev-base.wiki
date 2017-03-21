@@ -33,7 +33,7 @@
 
 ### Modulo 3 - Progettare e Realizzare un Videogioco
 
-1. *Coming Soon*
+1. [Proposte di progetto](Proposte-di-progetto)
 
 ### Varie
 
