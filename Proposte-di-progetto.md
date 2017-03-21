@@ -22,22 +22,10 @@ https://github.com/marcosecchi/fda-2017-base-project-1
 
 Scegliere una delle due varianti:
 
-* variante a 'retro': https://github.com/marcosecchi/fda-2017-base-project-2a
-* variante b 'retro': https://github.com/marcosecchi/fda-2017-base-project-2b
+* *variante a 'retro'*: https://github.com/marcosecchi/fda-2017-base-project-2a
+* *variante b 'retro'*: https://github.com/marcosecchi/fda-2017-base-project-2b
 
-## Proposta 3: Space Shooter
-
-*Livello di difficoltà:* :octocat: :octocat: :octocat:
-
-#### Specifiche
-
-*Coming Soon*
-
-#### Repository Link
-
-*Coming Soon*
-
-## Proposta 4: Dieselpunk Shooter
+## Proposta 3: Shooter
 
 *Livello di difficoltà:* :octocat: :octocat: :octocat:
 
@@ -47,5 +35,7 @@ Scegliere una delle due varianti:
 
 #### Repository Link
 
-*Coming Soon*
+* *variante a 'sci-fi'*: https://github.com/marcosecchi/fda-2017-base-project-3a
+* *variante b 'dieselpunk'*: https://github.com/marcosecchi/fda-2017-base-project-3b
+
 
