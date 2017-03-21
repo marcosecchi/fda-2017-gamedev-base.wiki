@@ -22,7 +22,7 @@ https://github.com/marcosecchi/fda-2017-base-project-1
 
 Scegliere una delle due varianti:
 
-* Variante 'retro': https://github.com/marcosecchi/fda-2017-base-project-2
+* variante 1 'retro': https://github.com/marcosecchi/fda-2017-base-project-2
 
 ## Proposta 3: Space Shooter
 
