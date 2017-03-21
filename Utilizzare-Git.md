@@ -6,4 +6,4 @@ Non si esplorerà Git nel dettaglio, ma si utilizzerà un workflow denominato (G
 
 ## Tutorial Introduttivo
 
-E' consigliata la lettura del seguente tutorial: https://guides.github.com/activities/hello-world/
+E' consigliata la lettura del seguente tutorial (che verrà comunque eseguito in classe): https://guides.github.com/activities/hello-world/
