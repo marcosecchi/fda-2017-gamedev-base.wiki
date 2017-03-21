@@ -1,4 +1,8 @@
-Tutti i membri del corso sono invitati a partecipare ad un gruppo per la realizzazione di un videogame. Le regole da seguire sono elencate di seguito:
+Tutti i membri del corso sono invitati a partecipare ad un gruppo per la realizzazione di un videogame.
+
+## Regole
+
+Le regole da seguire sono elencate di seguito:
 
 * il progetto deve essere realizzato in Lua/LÖVE
 * il progetto deve essere salvato su GitHub
