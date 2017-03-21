@@ -6,7 +6,7 @@ Le regole da seguire sono elencate di seguito:
 
 * il progetto deve essere realizzato in Lua/LÖVE
 * il progetto deve essere salvato su GitHub
-* le [proposte di progetto saranno tre](Proposte-di-progetto) ed ogni gruppo può scegliere il progetto che preferisce
+* saranno presentate [alcune proposte di progetto](Proposte-di-progetto), in ordine di difficoltà, ed ogni gruppo può scegliere il progetto che preferisce
 * più di un gruppo può scegliere la stessa proposta di progetto
 * i gruppi devono essere formati da tre o più persone
 * è **fortemente consigliato** mantenere una documentazione del progetto, ad esempio tramite il wiki disponibile tramite GitHub
