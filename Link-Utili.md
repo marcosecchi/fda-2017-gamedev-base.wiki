@@ -29,6 +29,13 @@
 
 * [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
+## Audio
+
+### Generatori di effetti
+
+* [Bfxr](http://www.bfxr.net/)
+* [Leshy SFMaker](https://www.leshylabs.com/apps/sfMaker/)
+
 # Link Vari
 
 ## Alcuni game engine che utilizzano Lua
