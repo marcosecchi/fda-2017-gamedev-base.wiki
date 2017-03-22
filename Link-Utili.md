@@ -29,6 +29,10 @@
 
 * [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
+## Strumenti Grafici
+
+* [Tiled](http://www.mapeditor.org/)
+
 ## Audio
 
 ### Generatori di effetti
