@@ -10,5 +10,5 @@ Le regole da seguire sono elencate di seguito:
 * più di un gruppo può scegliere la stessa proposta di progetto
 * i gruppi devono essere formati da tre o più persone
 * è **fortemente consigliato** mantenere una documentazione del progetto, ad esempio tramite il wiki disponibile tramite GitHub
-* su *Slack* sono disponibili quattro canali privati (*Team Alpha*, *Team Bravo*, *Team Charlie*, *Team Delta*): ogni gruppo verrà iscritto ad un canale per poter discutere a proprio piacimento dello sviluppo del progetto
+* su *Slack* sono disponibili alcuni canali (*team-alfa*, *team-bravo*, *team-charlie*, etc.): i membri di un gruppo sceglieranno a quale canale (che diventerà privato) iscriversi, per poter discutere a proprio piacimento dello sviluppo del progetto
 
