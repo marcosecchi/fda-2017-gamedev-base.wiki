@@ -12,30 +12,48 @@ https://github.com/marcosecchi/fda-2017-base-project-1
 
 ## Proposta 2: Roguelike
 
-*Livello di difficoltà:* :octocat: :octocat:
-
 #### Specifiche
 
 *Coming Soon*
 
+Scegliere una delle due varianti proposte.
+
+### Variante 1 - Retro
+
+*Livello di difficoltà:* :octocat: :octocat:
+
 #### Repository Link
 
-Scegliere una delle due varianti:
+https://github.com/marcosecchi/fda-2017-base-project-2a
 
-* *variante a 'retro'*: https://github.com/marcosecchi/fda-2017-base-project-2a
-* *variante b 'retro'*: https://github.com/marcosecchi/fda-2017-base-project-2b
+### Variante 2
+
+*Livello di difficoltà:* :octocat: :octocat:
+
+#### Repository Link
+
+https://github.com/marcosecchi/fda-2017-base-project-2b
 
 ## Proposta 3: Shooter
 
-*Livello di difficoltà:* :octocat: :octocat: :octocat:
-
 #### Specifiche
 
 *Coming Soon*
 
+### Variante 1 - SciFi
+
+*Livello di difficoltà:* :octocat: :octocat: :octocat:
+
 #### Repository Link
 
-* *variante a 'sci-fi'*: https://github.com/marcosecchi/fda-2017-base-project-3a
-* *variante b 'dieselpunk'*: https://github.com/marcosecchi/fda-2017-base-project-3b
+https://github.com/marcosecchi/fda-2017-base-project-3a
+
+### Variante 2 - Dieselpunk
+
+*Livello di difficoltà:* :skull: :skull: :skull: :skull:
+
+#### Repository Link
+
+https://github.com/marcosecchi/fda-2017-base-project-3b
 
 
