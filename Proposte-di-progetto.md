@@ -28,7 +28,7 @@ https://github.com/marcosecchi/fda-2017-base-project-2a
 
 ### Variante 2
 
-*Livello di difficoltà:* :octocat: :octocat:
+*Livello di difficoltà:* :octocat: :octocat: :octocat:
 
 #### Repository Link
 
