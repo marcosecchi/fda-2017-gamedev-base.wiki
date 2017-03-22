@@ -31,7 +31,8 @@
 
 ## Strumenti Grafici
 
-* [Tiled](http://www.mapeditor.org/)
+* [Tiled](http://www.mapeditor.org/): editor per tile maps
+* [STI](https://github.com/karai17/Simple-Tiled-Implementation): libreria per utilizzare Tiled in LÖVE
 
 ## Audio
 
