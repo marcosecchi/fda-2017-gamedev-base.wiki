@@ -10,6 +10,10 @@
 
 https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 
+#### Reference
+
+* [Wikipedia](https://en.wikipedia.org/wiki/Flappy_Bird)
+
 ## Proposta 2: Roguelike
 
 *Livello di difficoltà:* :octocat: :octocat: / :octocat: :octocat: :octocat:
@@ -21,6 +25,12 @@ https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 #### Link agli asset
 
 https://dl.dropboxusercontent.com/u/4502254/RoguelikeAssets.zip
+
+#### Reference
+
+* [Pixel Dungeon](http://pixeldungeon.watabou.ru/)
+* [Hoplite](http://www.magmafortress.com/p/hoplite.html)
+* [NetHack](http://www.nethack.org/)
 
 ## Proposta 3: Scrolling Shooter
 
