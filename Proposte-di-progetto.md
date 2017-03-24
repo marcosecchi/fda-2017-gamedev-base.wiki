@@ -32,6 +32,7 @@ https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 * Intro/Splash
 * Outro
 * Dialoghi (Sì/No)
+* Storytelling
 * Audio (Loop + Effetti)
 * Animazioni (Sì/No)
 * Effetti Speciali
