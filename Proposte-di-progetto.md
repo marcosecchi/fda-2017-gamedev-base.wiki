@@ -21,7 +21,21 @@ https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 
 #### Specifiche
 
-*Coming Soon*
+##### Problematiche
+
+* Camera
+* Intelligenza artificiale
+* Collisioni (Sì/No)
+* Combattimenti
+* Level Design
+* GUI
+* Intro/Splash
+* Outro
+* Dialoghi (Sì/No)
+* Audio (Loop + Effetti)
+* Animazioni (Sì/No)
+* Effetti Speciali
+* Modello Dati
 
 #### Link agli asset
 
