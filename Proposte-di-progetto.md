@@ -30,7 +30,11 @@ https://dl.dropboxusercontent.com/u/4502254/RoguelikeAssets.zip
 
 * [Pixel Dungeon](http://pixeldungeon.watabou.ru/)
 * [Hoplite](http://www.magmafortress.com/p/hoplite.html)
+* [Crypt of the Necrodancer](http://necrodancer.com/)
 * [NetHack](http://www.nethack.org/)
+* [Brogue](https://sites.google.com/site/broguegame/home)
+* [Dwarf Fortess](http://www.bay12games.com/dwarves/)
+* [Desktop Dungeons](http://www.desktopdungeons.net/)
 
 ## Proposta 3: Scrolling Shooter
 
