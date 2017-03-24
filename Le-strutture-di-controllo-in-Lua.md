@@ -92,7 +92,7 @@ Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempi
 
 [Esempio su Repl.it](https://repl.it/GYG4/latest/162317)
 
-Un altro esempio è *pairs()*, simile al precedente, ma che itera su una coppia *chiave*, *valore*
+Un altro esempio è *pairs()*, simile al precedente, ma che itera su una coppia *chiave*, *valore*:
 
     for chiave, valore in pairs(tabella) do
         -- codice da eseguire
