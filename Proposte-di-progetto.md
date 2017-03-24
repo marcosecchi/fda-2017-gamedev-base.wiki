@@ -6,54 +6,30 @@
 
 *Coming Soon*
 
-#### Repository Link
+#### Link agli asset
 
-https://github.com/marcosecchi/fda-2017-base-project-1
+https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 
 ## Proposta 2: Roguelike
 
-#### Specifiche
-
-*Coming Soon*
-
-Scegliere una delle due varianti proposte.
-
-### Variante 1 - Retro
-
-*Livello di difficoltà:* :octocat: :octocat:
-
-#### Repository Link
-
-https://github.com/marcosecchi/fda-2017-base-project-2a
-
-### Variante 2
-
-*Livello di difficoltà:* :octocat: :octocat: :octocat:
-
-#### Repository Link
-
-https://github.com/marcosecchi/fda-2017-base-project-2b
-
-## Proposta 3: Shooter
+*Livello di difficoltà:* :octocat: :octocat: / :octocat: :octocat: :octocat:
 
 #### Specifiche
 
 *Coming Soon*
 
-### Variante 1 - SciFi
+#### Link agli asset
 
-*Livello di difficoltà:* :octocat: :octocat: :octocat:
+https://dl.dropboxusercontent.com/u/4502254/RoguelikeAssets.zip
 
-#### Repository Link
+## Proposta 3: Scrolling Shooter
 
-https://github.com/marcosecchi/fda-2017-base-project-3a
+*Livello di difficoltà:* :octocat: :octocat: :octocat: / :skull: :skull: :skull: :skull:
 
-### Variante 2 - Dieselpunk
+#### Specifiche
 
-*Livello di difficoltà:* :skull: :skull: :skull: :skull:
+*Coming Soon*
 
-#### Repository Link
+#### Link agli asset
 
-https://github.com/marcosecchi/fda-2017-base-project-3b
-
-
+https://dl.dropboxusercontent.com/u/4502254/ScrollingShooterAssets.zip
