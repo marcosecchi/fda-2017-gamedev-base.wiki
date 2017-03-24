@@ -86,11 +86,17 @@ La variabile può essere utilizzata all'interno del blocco (è quindi un valore 
 
 Il ciclo *for* generico sfrutta delle funzioni chiamate **iteratori**, ad esempio *ipairs()*:
 
-    for chiave, valore in ipairs(array) do
+    for indice, valore in ipairs(tabella) do
         -- codice da eseguire
     end
 
 [Esempio su Repl.it](https://repl.it/GYG4/latest/162317)
+
+Un altro esempio è *pairs()*, simile al precedente, ma che itera su una coppia *chiave*, *valore*
+
+    for chiave, valore in pairs(tabella) do
+        -- codice da eseguire
+    end
 
 ## Note
 
