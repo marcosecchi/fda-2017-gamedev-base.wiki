@@ -21,12 +21,9 @@
 
 * [Git](https://git-scm.com/): pagina ufficiale di Git
 
-## Linguaggi
+## Linguaggi e Game Engine
 
 * [Lua](https://www.lua.org/): il linguaggio di programmazione utilizzato durante il corso
-
-## Game Engines
-
 * [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
 ## Strumenti Grafici
@@ -40,6 +37,10 @@
 
 * [Bfxr](http://www.bfxr.net/)
 * [Leshy SFMaker](https://www.leshylabs.com/apps/sfMaker/)
+
+## Grafica
+
+* [OpenGameArt](http://opengameart.org/)
 
 # Link Vari
 
