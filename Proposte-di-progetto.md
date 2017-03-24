@@ -13,6 +13,7 @@ https://dl.dropboxusercontent.com/u/4502254/TappyPlaneAssets.zip
 #### Reference
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Flappy_Bird)
+* [Esempio con Scratch](https://scratch.mit.edu/projects/17828009/)
 
 ## Proposta 2: Roguelike
 
