@@ -19,6 +19,7 @@
     1. [Stringhe](Le-stringhe-in-Lua)
     2. [Tabelle](Le-tabelle-in-Lua)
     3. [Array](Gli-array-in-Lua)
+8. [Moduli](I-moduli-in-Lua)
 
 #### Git
 
