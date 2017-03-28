@@ -26,7 +26,7 @@
 * [Lua](https://www.lua.org/): il linguaggio di programmazione utilizzato durante il corso
 * [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
-### Librerie
+### Librerie per LÖVE
 
 * [STI](https://github.com/karai17/Simple-Tiled-Implementation): libreria per utilizzare Tiled in LÖVE
 
