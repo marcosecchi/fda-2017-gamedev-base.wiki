@@ -26,10 +26,15 @@
 * [Lua](https://www.lua.org/): il linguaggio di programmazione utilizzato durante il corso
 * [LÖVE](https://love2d.org/): game engine multipiattaforma, gratuito ed open-sorce, per sviluppare videogiochi in Lua
 
-## Strumenti Grafici
+### Librerie
+
+* [STI](https://github.com/karai17/Simple-Tiled-Implementation): libreria per utilizzare Tiled in LÖVE
+
+## Risorse Grafiche
 
 * [Tiled](http://www.mapeditor.org/): editor per tile maps
-* [STI](https://github.com/karai17/Simple-Tiled-Implementation): libreria per utilizzare Tiled in LÖVE
+* [Universal LPC SpriteSheet Generator](http://gaurav.munjal.us/Universal-LPC-Spritesheet-Character-Generator/)
+* [OpenGameArt](http://opengameart.org/)
 
 ## Audio
 
@@ -37,10 +42,6 @@
 
 * [Bfxr](http://www.bfxr.net/)
 * [Leshy SFMaker](https://www.leshylabs.com/apps/sfMaker/)
-
-## Grafica
-
-* [OpenGameArt](http://opengameart.org/)
 
 # Link Vari
 
