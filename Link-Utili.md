@@ -29,6 +29,9 @@
 ### Librerie per LÖVE
 
 * [STI](https://github.com/karai17/Simple-Tiled-Implementation): libreria per utilizzare Tiled in LÖVE
+* [HC](http://vrld.github.io/HardonCollider/): libreria per utilizzare le collisioni complesse (cerchi, poligoni) in LÖVE
+* [Bump](https://github.com/kikito/bump.lua): libreria per utilizzare le collisioni semplici (rettangoli) in LÖVE
+* [Sodapop](https://github.com/tesselode/sodapop): libreria per utilizzare le animazioni di spritesheet in LÖVE
 
 ## Risorse Grafiche
 
