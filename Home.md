@@ -39,5 +39,5 @@
 
 ### Varie
 
-1. [Setup](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Setup)
-1. [Link Utili](https://github.com/marcosecchi/fda-2016-gamedev-base/wiki/Link-Utili)
+1. [Setup](https://github.com/marcosecchi/fda-2017-gamedev-base/wiki/Setup)
+1. [Link Utili](https://github.com/marcosecchi/fda-2017-gamedev-base/wiki/Link-Utili)
